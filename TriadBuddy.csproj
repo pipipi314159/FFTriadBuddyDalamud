@@ -4,8 +4,8 @@
     <Version>1.13.0.2</Version>
     <Description>Triple triad solver</Description>
     <Copyright>(c) 2025 MgAl2O4</Copyright>
-    <PackageProjectUrl>https://github.com/cycleapple/FFTriadBuddyDalamud</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/cycleapple/FFTriadBuddyDalamud</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/pipipi314159/FFTriadBuddyDalamud</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/pipipi314159/FFTriadBuddyDalamud</RepositoryUrl>
   </PropertyGroup>
 
   <ItemGroup>
